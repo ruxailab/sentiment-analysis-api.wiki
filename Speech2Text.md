@@ -1,5 +1,5 @@
-https://huggingface.co/openai/whisper
-
+https://huggingface.co/openai/whisper-small
+https://github.com/openai/whisper
 
 https://campus.datacamp.com/courses/spoken-language-processing-in-python/using-the-python-speechrecognition-library?ex=11
 https://pythonbasics.org/transcribe-audio/
