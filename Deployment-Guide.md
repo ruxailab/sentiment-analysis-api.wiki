@@ -6,7 +6,7 @@
 #### Deployment:
 https://lightning.ai/lightning-ai/studios/deploy-machine-learning-api-with-fastapi-for-free
 https://www.youtube.com/watch?v=vieoHqt7pxo
-
+https://www.youtube.com/watch?v=0eMU23VyzR8
 
 
 https://www.digitalocean.com/community/tutorials/how-to-structure-a-large-flask-application-with-flask-blueprints-and-flask-sqlalchemy
