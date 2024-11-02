@@ -1,5 +1,3 @@
-# Changelog
-
 ## [Unreleased]
 - Fixing Postman
 
